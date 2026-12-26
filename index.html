@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>魔法少女ノ魔女裁判 | 非官方粉丝站</title>
+  <style>
+    :root{
+      --bg:#0b0714;
+      --panel:#171126;
+      --panel2:#211837;
+      --ink:#f4ecff;
+      --muted:#b8a9d9;
+      --pink:#ff4fa3;
+      --violet:#8b5cf6;
+      --gold:#ffd166;
+      --danger:#ff3b5c;
+      --line:rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:
+        radial-gradient(circle at 20% 10%, rgba(139,92,246,.28), transparent 28%),
+        radial-gradient(circle at 80% 0%, rgba(255,79,163,.22), transparent 26%),
+        var(--bg);
+      color:var(--ink);
+      font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+      line-height:1.65;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+    header{
+      position:sticky;top:0;z-index:10;
+      backdrop-filter:blur(14px);
+      background:rgba(11,7,20,.72);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;
+      min-height:64px;gap:16px;
+    }
+    .logo{
+      display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.5px;
+    }
+    .mark{
+      width:34px;height:34px;border-radius:12px;
+      background:linear-gradient(135deg,var(--pink),var(--violet));
+      box-shadow:0 0 26px rgba(255,79,163,.55);
+      display:grid;place-items:center;
+    }
+    .links{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+    .links a:hover{color:white}
+    .hero{padding:76px 0 54px;position:relative}
+    .badge{
+      display:inline-flex;gap:8px;align-items:center;
+      border:1px solid rgba(255,209,102,.45);
+      color:var(--gold);
+      background:rgba(255,209,102,.08);
+      padding:7px 12px;border-radius:999px;font-size:13px;
+    }
+    h1{
+      margin:18px 0 10px;
+      font-size:clamp(34px,6vw,70px);
+      line-height:1.02;
+      letter-spacing:-1.5px;
+    }
+    .grad{
+      background:linear-gradient(90deg,#fff,#ffb3d9 42%,#b79cff 72%,#fff);
+      -webkit-background-clip:text;background-clip:text;color:transparent;
+    }
+    .lead{max-width:760px;color:var(--muted);font-size:18px;margin:0}
+    .heroCard{
+      margin-top:28px;
+      display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+    }
+    .mini{
+      background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));
+      border:1px solid var(--line);border-radius:18px;padding:14px;
+    }
+    .mini b{display:block;font-size:20px}
+    .mini span{color:var(--muted);font-size:13px}
+    section{padding:46px 0;border-top:1px solid rgba(255,255,255,.07)}
+    h2{font-size:clamp(26px,4vw,42px);margin:0 0 14px;letter-spacing:-.5px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+    .card{
+      background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.025));
+      border:1px solid var(--line);border-radius:22px;padding:18px;
+      transition:.18s transform,.18s border-color;
+    }
+    .card:hover{transform:translateY(-3px);border-color:rgba(255,79,163,.45)}
+    .tag{
+      display:inline-block;padding:4px 10px;border-radius:999px;
+      background:rgba(139,92,246,.16);border:1px solid rgba(139,92,246,.38);
+      color:#dccfff;font-size:12px;margin-bottom:10px;
+    }
+    .trial{
+      display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px;
+    }
+    .step{
+      position:relative;min-height:132px;border-radius:18px;padding:14px;
+      background:var(--panel);border:1px solid var(--line);overflow:hidden;
+    }
+    .step:after{
+      content:"";position:absolute;inset:auto -30px -46px auto;width:110px;height:110px;border-radius:50%;
+      background:radial-gradient(circle,rgba(255,79,163,.38),transparent 68%);
+    }
+    .num{font-size:28px;font-weight:900;color:var(--pink)}
+    .step p{margin:8px 0 0;color:var(--muted);font-size:14px}
+    .roles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+    .role{
+      border:1px solid var(--line);border-radius:18px;padding:16px;min-height:150px;
+      background:
+        linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02)),
+        repeating-linear-gradient(135deg,transparent 0 12px,rgba(255,255,255,.025) 12px 13px);
+    }
+    .avatar{
+      width:48px;height:48px;border-radius:16px;display:grid;place-items:center;
+      font-size:24px;background:rgba(255,255,255,.08);border:1px solid var(--line);
+      margin-bottom:10px;
+    }
+    .role b{display:block}
+    .role span{color:var(--muted);font-size:13px}
+    .note{
+      margin-top:18px;padding:14px 16px;border-radius:16px;
+      border:1px solid rgba(255,59,92,.38);background:rgba(255,59,92,.08);
+      color:#ffd6de;
+    }
+    form{display:grid;gap:10px;margin-top:18px}
+    input,textarea{
+      width:100%;border:1px solid var(--line);border-radius:14px;padding:12px 14px;
+      background:#0f0a1c;color:var(--ink);outline:none;
+    }
+    textarea{min-height:96px;resize:vertical}
+    button{
+      border:0;border-radius:14px;padding:12px 16px;font-weight:900;cursor:pointer;
+      background:linear-gradient(135deg,var(--pink),var(--violet));color:white;
+      box-shadow:0 10px 28px rgba(139,92,246,.28);
+    }
+    button:active{transform:translateY(1px)}
+    .msg{
+      margin-top:12px;padding:12px 14px;border-radius:14px;
+      background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--muted);
+    }
+    footer{padding:36px 0 54px;color:var(--muted);font-size:13px;border-top:1px solid rgba(255,255,255,.07)}
+    @media (max-width:860px){
+      .heroCard{grid-template-columns:repeat(2,1fr)}
+      .grid{grid-template-columns:1fr}
+      .trial{grid-template-columns:1fr 1fr}
+      .roles{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:520px){
+      .heroCard,.trial,.roles{grid-template-columns:1fr}
+      .links{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#top">
+        <span class="mark">⚖️</span>
+        <span>魔女裁判·粉丝页</span>
+      </a>
+      <nav class="links">
+        <a href="#about">定位</a>
+        <a href="#loop">审判循环</a>
+        <a href="#roles">候补</a>
+        <a href="#board">留言</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero" style="border-top:0">
+      <span class="badge">非官方粉丝站 · 尽量无剧透 · 魔法少女 × 死亡审判</span>
+      <h1>魔法少女<span class="grad">ノ</span>魔女裁判</h1>
+      <p class="lead">
+        当可爱皮相遇上“找出魔女”的死亡审判，画风越粉，刀越稳。
+        这里只做入坑导航、无剧透玩法拆解和粉丝留言，不放官方图，安心看。
+      </p>
+      <div class="heroCard">
+        <div class="mini"><b>类型</b><span>悬疑视觉小说 / 推理审判</span></div>
+        <div class="mini"><b>气质</b><span>黑深残 · 弹丸式节奏</span></div>
+        <div class="mini"><b>平台</b><span>PC / Switch 版信息自行核对</span></div>
+        <div class="mini"><b>适合</b><span>能吃刀、爱推理、不怕心绞痛的二刺螈</span></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>一句话定位</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="tag">外壳</span>
+          <b>魔法少女系美术</b>
+          <p>粉紫色调、少女契约、日常小互动，先把心放下。</p>
+        </div>
+        <div class="card">
+          <span class="tag">骨架</span>
+          <b>死亡游戏推理</b>
+          <p>案子发生后开庭，追问证词、找矛盾、锁定“魔女”。</p>
+        </div>
+        <div class="card">
+          <span class="tag">后劲</span>
+          <b>真相要二周目补</b>
+          <p>很多反转藏在后半和回收线，一周目看爽，二周目看冷。</p>
+        </div>
+      </div>
+      <div class="note">雷点预告：死亡、背叛、处刑、心理压迫。受不了“粉切黑”和人性互刀就别硬冲。</div>
+    </section>
+
+    <section id="loop">
+      <h2>审判循环怎么跑</h2>
+      <div class="trial">
+        <div class="step"><div class="num">01</div><b>日常</b><p>先建立感情，越可爱越危险。</p></div>
+        <div class="step"><div class="num">02</div><b>事件</b><p>规则收紧，有人开始“不对劲”。</p></div>
+        <div class="step"><div class="num">03</div><b>搜查</b><p>翻房间、比证词、捡漏关键句。</p></div>
+        <div class="step"><div class="num">04</div><b>审判</b><p>打断发言，甩证据，逼出破绽。</p></div>
+        <div class="step"><div class="num">05</div><b>处刑</b><p>判错人心梗，判对也心梗。</p></div>
+      </div>
+    </section>
+
+    <section id="roles">
+      <h2>候补魔女 13 席</h2>
+      <p style="color:var(--muted);margin:0">这里故意不写真名和身份，防剧透。你自己玩时再对号入座。</p>
+      <div class="roles">
+        <div class="role"><div class="avatar">🎀</div><b>NO.01</b><span>看似最稳的那位，通常最危险。</span></div>
+        <div class="role"><div class="avatar">🧸</div><b>NO.02</b><span>负责可爱，也负责让人破防。</span></div>
+        <div class="role"><div class="avatar">🔪</div><b>NO.03</b><span>发言很快，刀人也可能很快。</span></div>
+        <div class="role"><div class="avatar">🕯️</div><b>NO.04</b><span>安静型，线索多在她沉默里。</span></div>
+        <div class="role"><div class="avatar">🪞</div><b>NO.05</b><span>镜子位，真相反射最刺眼。</span></div>
+        <div class="role"><div class="avatar">💌</div><b>NO.06</b><span>情感位，友情旗子高高举起。</span></div>
+        <div class="role"><div class="avatar">🧪</div><b>NO.07</b><span>理性位，越计算越显得冷。</span></div>
+        <div class="role"><div class="avatar">👑</div><b>NO.08</b><span>领袖位，背锅和带队二选一。</span></div>
+      </div>
+    </section>
+
+    <section id="board">
+      <h2>无剧透留言板</h2>
+      <form id="form">
+        <input id="name" maxlength="12" placeholder="昵称，别写真名" />
+        <textarea id="text" maxlength="140" placeholder="吐槽/入坑理由/雷点预警，别剧透"></textarea>
+        <button type="submit">钉到墙上</button>
+      </form>
+      <div id="list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      非官方粉丝页，只用于学习交流；游戏名、角色与设定版权归原作者/发行方。别把我当官方，也别在评论区真人快打。
+    </div>
+  </footer>
+
+  <script>
+    const form = document.querySelector('#form');
+    const name = document.querySelector('#name');
+    const text = document.querySelector('#text');
+    const list = document.querySelector('#list');
+    const key = 'mqwt_board_v1';
+
+    function load(){
+      try{return JSON.parse(localStorage.getItem(key)) || []}
+      catch(e){return []}
+    }
+    function save(arr){localStorage.setItem(key, JSON.stringify(arr.slice(0,30)))}
+    function render(){
+      const arr = load();
+      list.innerHTML = arr.length ? arr.map(m =>
+        `<div class="msg"><b style="color:#fff">${escapeHtml(m.n)}</b>：${escapeHtml(m.t)}<br><small>${m.d}</small></div>`
+      ).join('') : `<div class="msg">还没有钉子，来第一颗。</div>`;
+    }
+    function escapeHtml(s){
+      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const n = name.value.trim() || '匿名魔女';
+      const t = text.value.trim();
+      if(!t) return;
+      const arr = load();
+      arr.unshift({n, t, d:new Date().toLocaleString('zh-CN', {hour12:false})});
+      save(arr); text.value=''; render();
+    });
+    render();
+  </script>
+</body>
+</html>
