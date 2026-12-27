@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>魔裁粉丝站</title>
+<style>
+:root{--bg:#0b0714;--card:#181027;--ink:#f5edff;--muted:#bbaedf;--pink:#ff4fa3;--violet:#8b5cf6;--gold:#ffd166;--red:#ff3b5c;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 18% 8%,rgba(139,92,246,.30),transparent 30%),radial-gradient(circle at 82% 0%,rgba(255,79,163,.22),transparent 28%),var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.7;font-size:16px}body.big{font-size:19px}.wrap{max-width:1080px;margin:auto;padding:0 18px}a{color:inherit;text-decoration:none}header{position:sticky;top:0;z-index:5;background:rgba(11,7,20,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:12px}.logo{display:flex;gap:10px;align-items:center;font-weight:900}.mark{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--pink),var(--violet));display:grid;place-items:center;box-shadow:0 0 28px rgba(255,79,163,.5)}.links{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.links a,.links button{padding:8px 12px;border-radius:999px;color:var(--muted);font-size:14px;border:0;background:transparent;cursor:pointer;font-family:inherit}.links a.active,.links a:hover,.links button:hover{color:white;background:rgba(255,255,255,.08)}main{padding:56px 0}.badge{display:inline-block;border:1px solid rgba(255,209,102,.45);color:var(--gold);background:rgba(255,209,102,.08);padding:7px 12px;border-radius:999px;font-size:13px}h1{font-size:clamp(34px,6vw,68px);line-height:1.03;letter-spacing:-1.5px;margin:16px 0 10px}h2{font-size:clamp(26px,4vw,42px);margin:0 0 14px;letter-spacing:-.5px}h3{font-size:22px;margin:20px 0 8px}h4{font-size:18px;margin:18px 0 6px}.grad{background:linear-gradient(90deg,#fff,#ffb3d9 42%,#b79cff 72%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);max-width:820px;margin:0;font-size:18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.card{background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:22px;padding:18px}.tag{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(139,92,246,.16);border:1px solid rgba(139,92,246,.38);color:#e0d3ff;font-size:12px;margin-bottom:10px}.note{margin-top:18px;padding:14px 16px;border-radius:16px;border:1px solid rgba(255,59,92,.38);background:rgba(255,59,92,.08);color:#ffd6de}.heroBtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-block;border-radius:999px;padding:10px 16px;background:linear-gradient(135deg,var(--pink),var(--violet));font-weight:900}.btn.ghost{background:rgba(255,255,255,.08);border:1px solid var(--line)}.stat{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}.stat .box{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:14px}.stat b{display:block;font-size:22px}.stat span{color:var(--muted);font-size:13px}.twoCol{display:grid;grid-template-columns:1.25fr .85fr;gap:14px;margin-top:22px}.panel{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:20px;padding:16px}.panel h3{margin:0 0 10px}.listItem{padding:10px 0;border-top:1px dashed rgba(255,255,255,.12);color:var(--muted)}.listItem:first-of-type{border-top:0}.listItem a{color:#ffd2e9}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}.step{min-height:132px;border-radius:18px;padding:14px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden}.step:after{content:"";position:absolute;right:-34px;bottom:-48px;width:112px;height:112px;border-radius:50%;background:radial-gradient(circle,rgba(255,79,163,.38),transparent 68%)}.num{font-size:28px;font-weight:900;color:var(--pink)}.step p{margin:8px 0 0;color:var(--muted);font-size:14px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.toolbar input,.toolbar button{border:1px solid var(--line);background:#0f0a1c;color:var(--ink);border-radius:12px;padding:10px 12px}.toolbar button{cursor:pointer;background:linear-gradient(135deg,var(--pink),var(--violet));border:0;font-weight:900}.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8px}.role{min-height:176px;border:1px solid var(--line);border-radius:18px;padding:16px;background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(255,255,255,.025) 12px 13px),linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02))}.avatar{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;font-size:23px;background:rgba(255,255,255,.08);border:1px solid var(--line);margin-bottom:10px}.role span{color:var(--muted);font-size:13px}.vote{margin-top:10px;width:100%;border:0;border-radius:12px;padding:9px 10px;background:rgba(255,79,163,.16);color:#ffd2e9;border:1px solid rgba(255,79,163,.35);cursor:pointer}.vote:hover{background:rgba(255,79,163,.28)}.term{margin-top:12px;border-left:3px solid var(--violet);padding-left:12px;color:var(--muted)}.term b{color:var(--ink)}.guideWrap{max-width:900px}.gl{padding:7px 0;border-top:1px dashed rgba(255,255,255,.10);color:var(--muted)}.gl:first-child{border-top:0}.gl b{color:var(--ink)}details.spoiler{margin-top:18px;border:1px solid rgba(255,59,92,.55);border-radius:18px;background:rgba(255,59,92,.06)}details.spoiler summary{cursor:pointer;color:#ffd6de;padding:14px 16px;font-weight:900}details.spoiler .inside{padding:0 16px 16px}.sub{font-size:22px;margin:24px 0 8px}section.page{display:none}section.page.show{display:block}footer{padding:34px 0 54px;color:var(--muted);font-size:13px;border-top:1px solid rgba(255,255,255,.07)}@media(max-width:860px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.roles{grid-template-columns:1fr 1fr}.stat{grid-template-columns:repeat(2,1fr)}.twoCol{grid-template-columns:1fr}}@media(max-width:520px){.links a,.links button{padding:7px 9px;font-size:13px}.steps,.roles{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column;padding:10px 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a class="logo" href="#/"><span class="mark">⚖️</span><span>魔裁粉丝站</span></a>
+<nav class="links">
+<a href="#/" data-page="home">首页</a>
+<a href="#/girls" data-page="girls">候补档案</a>
+<a href="#/trial" data-page="trial">审判流程</a>
+<a href="#/guide" data-page="guide">攻略</a>
+<a href="#/about" data-page="about">关于</a>
+<button id="fontBtn" type="button">大字</button>
+</nav>
+</div>
+</header>
+
+<main class="wrap">
+<section class="page" id="page-home">
+<span class="badge">非官方同好页 · 无剧透首页 · 剧透在攻略页折叠</span>
+<h1>魔裁<span class="grad">粉丝站</span></h1>
+<p class="lead">先不整花活，把能看的都摆上：候补档案、审判思路、更新记录、雷点提醒。本站 slowly update，不跟官方抢饭碗。</p>
+
+<div class="heroBtns">
+<a class="btn" href="#/girls">进入候补档案</a>
+<a class="btn ghost" href="#/trial">看审判思路</a>
+<a class="btn ghost" href="#/guide">剧透攻略</a>
+<a class="btn ghost" href="#/about">关于/边界</a>
+</div>
+
+<div class="stat">
+<div class="box"><b>13</b><span>候补席位占位</span></div>
+<div class="box"><b>5</b><span>当前页面数量</span></div>
+<div class="box"><b>本地</b><span>投票仅自己可见</span></div>
+<div class="box"><b>v0.3</b><span>加入攻略折叠页</span></div>
+</div>
+
+<div class="grid">
+<div class="card"><span class="tag">无剧透</span><b>候补档案</b><p>13 席占位卡，只写气质和席位，不写真名。</p></div>
+<div class="card"><span class="tag">能练脑</span><b>审判流程</b><p>开庭节奏 + 举证思路，适合玩前建立预期。</p></div>
+<div class="card"><span class="tag">怕剧透别点</span><b>攻略页</b><p>初期到 ED 后、三周目、月代雪段都在折叠里。</p></div>
+</div>
+
+<div class="twoCol">
+<div class="panel">
+<h3>更新日志</h3>
+<div class="listItem"><b>v0.3</b>：新增“攻略”页，剧透内容默认折叠；顺序已按初期→ED后→三周目重排。</div>
+<div class="listItem"><b>v0.2</b>：首页加强，候补档案扩到 13 席，新增搜索/筛选/本地投票。</div>
+<div class="listItem"><b>v0.1</b>：网站跑通，搞定导航、二级页面、手机适配、大字按钮。</div>
+<div class="listItem"><b>TODO</b>：favicon、404、公共信箱或 Giscus 评论、主题皮肤。</div>
+</div>
+
+<div class="panel">
+<h3>快速入口</h3>
+<div class="listItem"><a href="#/girls">搜“镜子”看真相位</a></div>
+<div class="listItem"><a href="#/girls">筛“领袖”看带队风险</a></div>
+<div class="listItem"><a href="#/trial">学“先锁时间再锁行为”</a></div>
+<div class="listItem"><a href="#/guide">看剧透攻略前请三思</a></div>
+<div class="listItem"><a href="#/about">看本站边界和免责声明</a></div>
+</div>
+</div>
+
+<div class="note">提醒：这里是粉丝站，不是官方站；别在公开页面发真名、学校、住址、联系方式。</div>
+</section>
+
+<section class="page" id="page-girls">
+<h2>候补档案 13 席</h2>
+<p class="lead">无剧透占位卡。投票只存在你自己的浏览器，别人看不到。</p>
+<div class="toolbar">
+<input id="q" placeholder="搜索：领袖 / 镜子 / 理性 / 谜团" />
+<button data-f="all">全部</button>
+<button data-f="leader">领袖</button>
+<button data-f="emotion">情感</button>
+<button data-f="mind">理性</button>
+<button data-f="mystery">谜团</button>
+<button id="randomBtn" type="button">随机抽一个</button>
+</div>
+<div id="randomOut" class="note" style="display:none"></div>
+<div class="roles" id="girlsList"></div>
+<div class="note">真名、身份、结局先不放。不是忘了，是怕剧透。</div>
+</section>
+
+<section class="page" id="page-trial">
+<h2>审判流程</h2>
+<p class="lead">核心节奏：越日常越危险，越可爱越要留心。</p>
+<div class="steps">
+<div class="step"><div class="num">01</div><b>日常</b><p>先建立感情，记住谁说过什么。</p></div>
+<div class="step"><div class="num">02</div><b>事件</b><p>规则收紧，行为和之前对不上。</p></div>
+<div class="step"><div class="num">03</div><b>搜查</b><p>先锁时间线，再找物证矛盾。</p></div>
+<div class="step"><div class="num">04</div><b>审判</b><p>抓发言漏洞，用证物砸回去。</p></div>
+<div class="step"><div class="num">05</div><b>回收</b><p>错判也会给线索，但心疼是真的。</p></div>
+</div>
+
+<h3>无剧透举证思路</h3>
+<div class="term"><b>先锁时间：</b>谁在哪、谁缺席、谁说漏了分钟数。</div>
+<div class="term"><b>再锁行为：</b>平时不做的事，案发后突然做了，就很吵。</div>
+<div class="term"><b>最后锁动机：</b>别被“她好像没理由”骗了，理由常被藏起来。</div>
+<div class="term"><b>别急着信领袖：</b>带队的人话最完整，也最像排练过。</div>
+<div class="term"><b>留一个备胎结论：</b>真相常不是最惨那个，是最会装没事那个。</div>
+</section>
+
+<section class="page guideWrap" id="page-guide">
+<h2>攻略</h2>
+<p class="lead">这页是剧透答案向，含初期审判、ED后轮回、三周目与月代雪段。默认折叠。</p>
+
+<div class="note">再次提醒：公开网页源码可被查看，details 不是保险柜。只放你愿意公开的攻略。</div>
+
+<details class="spoiler">
+<summary>我确认要查看剧透攻略</summary>
+<div class="inside">
+
+<h3 class="sub">一、初期审判</h3>
+<h4>第一场审判选项</h4>
+<p class="gl">「橘雪莉」：用手上的笔→魔法</p>
+<p class="gl">「橘雪莉」：凶手→出示证物：安安的素描本</p>
+<p class="gl">「宝生玛格」：房间的状态→出示证物：地板的划痕→有问题的</p>
+<p class="gl">「紫藤亚里沙」：从房间外投掷进去→出示：弩枪的箭头</p>
+<p class="gl">「泽渡可可」：就给她来了→出示：被拆解的零件</p>
+<p class="gl">「莲见蕾雅」：不留任何痕迹</p>
+<p class="gl">「泽渡可可」：听到过脚步声→出示：城崎诺亚尸体照片→</p>
+<p class="gl">出示：喷漆罐→深夜时没人能进诺亚的房间→莲见蕾雅</p>
+<p class="gl">「莲见蕾雅」：有颜料挡着</p>
+<p class="gl">「宝生玛格」：伸长手就碰得到她→出示：扫帚→是凶手随身携带的</p>
+<p class="gl">「莲见蕾雅」：长枪存在过的证据→出示：沾血的发带→绑紧物体</p>
+<p class="gl">「莲见蕾雅」：【魅惑】魔法→魔法是谎言</p>
+<p class="gl">「远野汉娜」：无法移开视线</p>
+<p class="gl">「佐伯米莉亚」：颜料→无意中带走了颜料→出示：喷漆罐</p>
+<p class="gl">「莲见蕾雅」：证据→出示：直播回放→目前没有证据→指出证人：佐伯米莉亚→出示：水果的照片</p>
+
+<h4>第二场审判</h4>
+<p class="gl">【远野汉娜】：按照便条上所写的内容</p>
+<p class="gl">【橘雪莉】：腹部进行多次刺伤，从而杀害了她</p>
+<p class="gl">【黑部奈叶香】：门是锁着的→也许门本来就没有上锁</p>
+<p class="gl">【黑部奈叶香】：这有什么问题吗→出示：汉娜的录音数据</p>
+<p class="gl">【橘雪莉】：误会</p>
+<p class="gl">【橘雪莉】：模仿声音→还有其他伪造声音的方法→出示：汉娜的录音数据</p>
+<p class="gl">【宝生玛格】：远程操控→有除奈叶香以外的人可以删掉→指出：夏目安安</p>
+<p class="gl">【夏目安安】：没有必要伪造米莉亚声音→她无法远程操作</p>
+<p class="gl">【夏目安安】：不确定之事→魔法</p>
+<p class="gl">【夏目安安】：谁都能进入房间→如果门是锁着的，奈叶香也不可能打开→可以证明→指出：看守</p>
+<p class="gl">【看守】：共犯→我知道→指出：夏目安安</p>
+<p class="gl">【夏目安安】：有人能可以提出新的见解→指出：典狱长</p>
+<p class="gl">【典狱长】：手机出问题→有关手机的说法与案件相矛盾</p>
+<p class="gl">【黑部奈叶香】：手机被做了什么手脚→打个电话就知道了→指出：佐伯米莉亚</p>
+
+<h4>第三场审判</h4>
+<p class="gl">【冰上梅露露】：事故→魔法</p>
+<p class="gl">【宝生玛格】：异常→火灾→出示：烧焦的痕迹</p>
+<p class="gl">【泽渡可可】：想放火烧毁证据→目的并非烧毁证据</p>
+<p class="gl">【橘雪莉】：躲起来了→出示：看守摄像头</p>
+<p class="gl">【紫藤亚里沙】：鞭炮→出示：弹痕→指出：黑部奈叶香</p>
+<p class="gl">【宝生玛格】：痕迹→出示：亚里沙的玩偶</p>
+<p class="gl">【冰上梅露露】：现象→和震动有关</p>
+<p class="gl">【橘雪莉】：地震→典狱长的雕像</p>
+<p class="gl">【紫藤亚里沙】：普通→设计</p>
+<p class="gl">【泽渡可可】：互换位置→建筑</p>
+<p class="gl">【冰上梅露露】：证明→调查照片→窗户→指出：橘雪莉</p>
+<p class="gl">【橘雪莉】：被抬起的痕迹→出示：石砖地面→时间</p>
+<p class="gl">【冰上梅露露】：伤者→出示：弹痕→自己弄伤的</p>
+
+<h4>第四场审判</h4>
+<p class="gl">【宝生玛格】：奈叶香→幕后黑手</p>
+<p class="gl">【宝生玛格】：深夜的审判庭→不在深夜也需要蜡烛</p>
+<p class="gl">【宝生玛格】：启动→有问题的</p>
+<p class="gl">【宝生玛格】：身体是湿的→没人泼水在她身上→出示：地下冷冻室</p>
+<p class="gl">【宝生玛格】：曾经通电的证据→不触电也可以产生这种痕迹→出示：安眠药→魔法</p>
+<p class="gl">【宝生玛格】：凶器→真正的凶器不是电椅→出示：安眠药→指出：紫藤亚里沙</p>
+<p class="gl">【泽渡可可】：死亡讯息→灼烧是意外→出示：玻璃碎片</p>
+<p class="gl">【泽渡可可】：死亡讯息→指出：冰上梅露露→避免怀疑梅露露是凶手</p>
+<p class="gl">【宝生玛格】：魔女审判→魔女→出示：亚里沙的尸体</p>
+<p class="gl">【典狱长】：移动了→有人在地下操作→指出：樱羽艾玛</p>
+<p class="gl">【宝生玛格】：樱羽艾玛→我没有杀人</p>
+
+<h4>第五场审判选项</h4>
+<p class="gl">【宝生玛格】：一处伤痕都没有→嘴里</p>
+<p class="gl">：没发现→消失了→冰→杀人现场</p>
+<p class="gl">【泽渡可可】：说不通→子弹数量对不上→其他人→幕后黑手</p>
+<p class="gl">【泽渡可可】：除非是猫→奈叶香变小了→切碎了</p>
+<p class="gl">【泽渡可可】：留下伤痕→使用了魔法→指出：冰上梅露露</p>
+<p class="gl">【泽渡可可】：衣服→出示：控制面板</p>
+<p class="gl">【宝生玛格】：伤口→有更多的死亡讯息→出示：保险箱→囚犯编号</p>
+<p class="gl">【宝生玛格】证言指出：能证明幕后黑手身份的证据→出示：透明的液体→毒药→指出：紫藤亚里沙</p>
+<p class="gl">【宝生玛格】：证据→出示：资料→指出：泽渡可可</p>
+
+<h3 class="sub">二、ED后 / 轮回线</h3>
+<h4>ED后第一次审判（二周目）</h4>
+<p class="gl">【远野汉娜】：立刻</p>
+<p class="gl">【橘雪莉】：手里的钝器</p>
+<p class="gl">&lt;证言更新&gt;【橘雪莉】：同时</p>
+<p class="gl">【城崎诺亚】：打晕过去→当时拿着安眠药瓶子</p>
+<p class="gl">【佐伯米莉亚】：魔法</p>
+<p class="gl">【佐伯米莉亚】：传来声响</p>
+<p class="gl">&lt;证言更新&gt;【莲见蕾雅】：只有你→伪造的声音</p>
+<p class="gl">【樱羽艾玛】：能杀死梅露露的人→指出：樱羽艾玛</p>
+<p class="gl">打破玻璃瓶的声音→艾玛与梅露露的通话</p>
+<p class="gl">【樱羽艾玛】：挂断了</p>
+<p class="gl">&lt;证言更新&gt;【紫藤亚里沙】：医务室</p>
+<p class="gl">【樱羽艾玛】：谈话内容→有人冒充梅露露→指出：宝生玛格</p>
+<p class="gl">【宝生玛格】：可以用作落脚点的东西→出示：昏倒的希罗</p>
+<p class="gl">【宝生玛格】：案发现场→魔法→空间音效</p>
+<p class="gl">【宝生玛格】：指纹→出示：梅露露的手机</p>
+<p class="gl">【宝生玛格】：跟我通话的→跟奈叶香证言矛盾</p>
+<p class="gl">&lt;证言更新&gt;【莲见蕾雅】：幻听→抑制了声音</p>
+<p class="gl">&lt;证言更新&gt;【黑部奈叶香】：意义→想让人尽快发现尸体</p>
+<p class="gl">&lt;证言更新&gt;【宝生玛格】：令人信服</p>
+
+<h4>ED后第二次审判</h4>
+<p class="gl">【黑部奈叶香】：只有我</p>
+<p class="gl">【樱羽艾玛】：录像→录像与事实情况有出入</p>
+<p class="gl">【樱羽艾玛】：约定时间</p>
+<p class="gl">&lt;证言更新&gt;【樱羽艾玛】：垃圾滑槽</p>
+<p class="gl">【樱羽艾玛】：其他地方→出示：焚烧炉室→直播回放→单独设置了背景</p>
+<p class="gl">【紫藤亚里沙】：不可能→空中</p>
+<p class="gl">【佐伯米莉亚】：注意到→重力</p>
+<p class="gl">【橘雪莉】：做得到</p>
+<p class="gl">【樱羽艾玛】：有条路→出示：纸堆→指出：城崎诺亚</p>
+<p class="gl">【城崎诺亚】：幽灵</p>
+<p class="gl">&lt;证言反驳更新&gt;【莲见蕾雅】：得先绑好垂下绳子→幽灵绑的绳子→指出：黑部奈叶香</p>
+<p class="gl">【远野汉娜】：只有我一个人→还有人没有不在场证明→指出：黑部奈叶香</p>
+<p class="gl">【黑部奈叶香】：聊的入迷</p>
+<p class="gl">&lt;证言更新&gt;【黑部奈叶香】：过了一会</p>
+<p class="gl">&lt;证言更新&gt;【黑部奈叶香】：当时可真安静啊→证言有问题→出示：淋浴房</p>
+<p class="gl">【佐伯米莉亚】：现场听到的→她用了魔法</p>
+
+<h4>ED后第三次审判</h4>
+<p class="gl">【城崎诺亚】：诺亚看到的</p>
+<p class="gl">【橘雪莉】：明显是凶杀案</p>
+<p class="gl">【橘雪莉】：碰巧拍下</p>
+<p class="gl">【橘雪莉】：对准栅栏→现场昏暗</p>
+<p class="gl">【橘雪莉】：达到杀人目的</p>
+<p class="gl">【橘雪莉】：一切痕迹→可可的尸体照片→血迹是假的</p>
+<p class="gl">【远野汉娜】：死掉了→并没有受伤→指出：夏目安安</p>
+<p class="gl">【莲见蕾雅】：可能→做好了不受伤的准备→出示：中庭→自导自演</p>
+<p class="gl">【莲见蕾雅】：没有→指出：樱羽艾玛</p>
+<p class="gl">【橘雪莉】：时间点问题→魔法→指出：城崎诺亚</p>
+<p class="gl">【城崎诺亚】：画画以外的事情→就是在画画→喷泉</p>
+<p class="gl">【城崎诺亚】：谁都能</p>
+<p class="gl">【城崎诺亚】：刚好下了一场雨→出示：米莉亚的照片</p>
+
+<h4>ED后第四次审判</h4>
+<p class="gl">【橘雪莉】：没地方可以躲起来</p>
+<p class="gl">【橘雪莉】：藏在→可以藏在电梯里</p>
+<p class="gl">【佐伯米莉亚】：从现场的情况来看→换上衣服的时间点</p>
+<p class="gl">【紫藤亚里沙】：凭空消失→出示：红色的液体→冰块</p>
+<p class="gl">【紫藤亚里沙】：坐→一开始就在电梯里</p>
+<p class="gl">【橘雪莉】：变轻→电梯没有承载重量</p>
+<p class="gl">【紫藤亚里沙】：抛接球</p>
+<p class="gl">【远野汉娜】：自己的身体→出示：礼服→自己的头发</p>
+<p class="gl">【远野汉娜】：时间→另一件</p>
+<p class="gl">【远野汉娜】：讨厌→艾玛喜欢汉娜→出示：艾玛的人偶</p>
+
+<h4>ED后第五次审判（三周目 / 第2部第5章）</h4>
+<p class="gl">【冰上梅露露】：原初的魔女</p>
+<p class="gl">【冰上梅露露】：大魔女大人的家人</p>
+<p class="gl">【莲见蕾雅】：目的</p>
+<p class="gl">【莲见蕾雅】：堂堂正正→魔法</p>
+<p class="gl">【莲见蕾雅】：将来→夏目安安凶杀案</p>
+<p class="gl">【城崎诺亚】：超喜欢画画的→诺亚喜欢画画</p>
+<p class="gl">【城崎诺亚】：不给看→根本看不懂</p>
+<p class="gl">【宝生玛格】：懂我的什么</p>
+<p class="gl">【宝生玛格】：信赖关系→我相信大家→我爱你</p>
+<p class="gl">【黑部奈叶香】：理由→你的家人也会得救→我有头绪</p>
+<p class="gl">【黑部奈叶香】：求</p>
+<p class="gl">【黑部奈叶香】：白白送死→牺牲自己</p>
+<p class="gl">【泽渡可可】：看</p>
+<p class="gl">【泽渡可可】：现实</p>
+<p class="gl">&lt;证言更新&gt;【泽渡可可】：不会</p>
+<p class="gl">【夏目安安】：轻松→泽渡可可</p>
+<p class="gl">【夏目安安】：过去</p>
+<p class="gl">&lt;证言更新&gt;【夏目安安】：看</p>
+<p class="gl">【夏目安安】：价值</p>
+<p class="gl">【佐伯米莉亚】：大家的好朋友</p>
+<p class="gl">&lt;证言更新&gt;【佐伯米莉亚】：留恋</p>
+<p class="gl">【佐伯米莉亚】：无视</p>
+<p class="gl">【紫藤亚里沙】：乖乖→洗脑</p>
+<p class="gl">&lt;证言更新&gt;【紫藤亚里沙】：让一切都结束好了</p>
+<p class="gl">【紫藤亚里沙】：罪人→幻视</p>
+<p class="gl">&lt;证言更新&gt;【紫藤亚里沙】：不会被原谅</p>
+<p class="gl">【远野汉娜】：做出这种事</p>
+<p class="gl">&lt;证言更新&gt;【远野汉娜】：杀人</p>
+<p class="gl">&lt;证言更新&gt;【远野汉娜】：雪莉</p>
+<p class="gl">&lt;证言更新&gt;【远野汉娜】：做不到</p>
+<p class="gl">【远野汉娜】：抛弃</p>
+<p class="gl">【橘雪莉】：悲伤是这样表达的吧→这是痛苦的感觉</p>
+<p class="gl">【橘雪莉】：越不像人类→远野汉娜凶杀案</p>
+
+<h4>魔法少女雪的魔女审判（月代雪段）</h4>
+<p class="gl">【樱羽艾玛】：我不知道</p>
+<p class="gl">【樱羽艾玛】：两个人</p>
+<p class="gl">【樱羽艾玛】：被霸凌→原罪：受厌恶之人→钢笔</p>
+<p class="gl">【月代雪】：执行</p>
+<p class="gl">【月代雪】：反驳→魔法：洗脑</p>
+<p class="gl">【月代雪】：灭绝其他种族</p>
+<p class="gl">&lt;证言更新&gt;【月代雪】证言指出：魔女→魔女不会死</p>
+<p class="gl">【月代雪】：无法动摇 不杀艾玛</p>
+<p class="gl">【月代雪】：这一切→交出魔法这件事有问题</p>
+<p class="gl">【城崎诺亚】：不愿意做的事</p>
+<p class="gl">【月代雪】：知晓她们的心情→出示：声音</p>
+<p class="gl">【月代雪】：很久以前就明白了→指出：冰上梅露露</p>
+<p class="gl">【月代雪】：水火不容</p>
+
+</div>
+</details>
+</section>
+
+<section class="page" id="page-about">
+<h2>关于本站</h2>
+<div class="grid">
+<div class="card"><span class="tag">性质</span><b>非官方粉丝页</b><p>只用于学习交流，不做资源站，不搬运官方素材。</p></div>
+<div class="card"><span class="tag">功能边界</span><b>本地≠公共</b><p>筛选、搜索、投票都在你自己浏览器里；要别人看到，后面再接真评论/信箱。</p></div>
+<div class="card"><span class="tag">剧透责任</span><b>攻略折叠</b><p>折叠只是防手滑，不防查看源码。转载/公开请自己承担剧透和版权风险。</p></div>
+<div class="card"><span class="tag">隐私</span><b>别留真信息</b><p>真名、学校、住址、联系方式、正脸照都别上公开站。</p></div>
+<div class="card"><span class="tag">版权</span><b>不搬图</b><p>官图、同人图没授权就不放；来源不明的图一律不用。</p></div>
+<div class="card"><span class="tag">下一步</span><b>可选项</b><p>favicon、404、公共信箱或 Giscus 评论、主题皮肤、排行榜。</p></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">© 2026 魔裁粉丝站 · 非官方同好页 · 游戏设定版权归原作者/发行方</div>
+</footer>
+
+<script>
+const girls=[
+{e:"🎀",n:"NO.01",t:"台面最稳，也最像藏刀。",c:"leader",k:"领袖 稳 危险"},
+{e:"🧸",n:"NO.02",t:"负责可爱，也负责让人破防。",c:"emotion",k:"情感 可爱 破防"},
+{e:"🔪",n:"NO.03",t:"嘴快，刀也可能快。",c:"mystery",k:"谜团 发言 快"},
+{e:"🕯️",n:"NO.04",t:"安静的人，常把线索藏在沉默里。",c:"mystery",k:"谜团 安静 沉默"},
+{e:"🪞",n:"NO.05",t:"镜子位，真相反射最刺眼。",c:"mind",k:"理性 镜子 真相"},
+{e:"💌",n:"NO.06",t:"友情旗高举，容易先碎。",c:"emotion",k:"情感 友情 信"},
+{e:"🧪",n:"NO.07",t:"越计算越冷，冷到像证物。",c:"mind",k:"理性 计算 冷"},
+{e:"👑",n:"NO.08",t:"带队和背锅，总要选一个。",c:"leader",k:"领袖 王 带队 背锅"},
+{e:"🗝️",n:"NO.09",t:"钥匙位，可能开锁，也可能开罪。",c:"mystery",k:"谜团 钥匙 秘密"},
+{e:"🧷",n:"NO.10",t:"缝补位，专缝逻辑漏洞。",c:"mind",k:"理性 缝补 逻辑"},
+{e:"🌙",n:"NO.11",t:"夜里最软，白天最硬。",c:"emotion",k:"情感 夜晚 脆弱"},
+{e:"🎭",n:"NO.12",t:"变脸位，越自然越可疑。",c:"mystery",k:"谜团 面具 伪装"},
+{e:"⚖️",n:"NO.13",t:"天平位，像审判，也像被告。",c:"leader",k:"领袖 天平 审判"}
+];
+let filter="all";
+const list=document.getElementById("girlsList");
+const q=document.getElementById("q");
+const out=document.getElementById("randomOut");
+function votes(){try{return JSON.parse(localStorage.getItem("mqwt_votes_v1"))||{}}catch(e){return{}}}
+function saveVotes(v){localStorage.setItem("mqwt_votes_v1",JSON.stringify(v))}
+function renderGirls(){
+const v=votes(),kw=q.value.trim().toLowerCase();
+list.innerHTML=girls.map((g,i)=>({...g,i})).filter(g=>(filter==="all"||g.c===filter)&&(!kw||(g.n+" "+g.t+" "+g.k).toLowerCase().includes(kw))).map(g=>`<div class="role"><div class="avatar">${g.e}</div><b>${g.n}</b><span>${g.t}</span><br><button class="vote" data-i="${g.i}" type="button">支持 +${v[g.i]||0}</button></div>`).join("")||`<div class="note">没筛到，换个关键词。</div>`;
+}
+list.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b)return;const v=votes();v[b.dataset.i]=(v[b.dataset.i]||0)+1;saveVotes(v);renderGirls()});
+q.addEventListener("input",renderGirls);
+document.querySelectorAll("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;renderGirls()}));
+document.getElementById("randomBtn").addEventListener("click",()=>{const g=girls[Math.floor(Math.random()*girls.length)];out.style.display="block";out.textContent=`今日被抽签盯上：${g.e} ${g.n} —— ${g.t}`});
+document.getElementById("fontBtn").addEventListener("click",()=>{document.body.classList.toggle("big");localStorage.setItem("mqwt_big",document.body.classList.contains("big")?"1":"0")});
+if(localStorage.getItem("mqwt_big")==="1"){document.body.classList.add("big")}
+function show(){const hash=location.hash.replace("#/","")||"home";document.querySelectorAll(".page").forEach(s=>s.classList.remove("show"));const el=document.getElementById("page-"+hash)||document.getElementById("page-home");el.classList.add("show");document.querySelectorAll(".links a[data-page]").forEach(a=>a.classList.toggle("active",a.dataset.page===hash||(hash==="home"&&a.dataset.page==="home")));renderGirls()}
+window.addEventListener("hashchange",show);show();
+</script>
+</body>
+</html>
